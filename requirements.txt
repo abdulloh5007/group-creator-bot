@@ -1,0 +1,4 @@
+Flask
+telethon
+flask_cors
+python-dotenv
